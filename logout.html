@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pingora - Home</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #f4f6f8;
+      color: #333;
+    }
+
+    header {
+      background: #ffffff;
+      padding: 20px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    header img {
+      height: 70px;
+      margin-bottom: 5px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 32px;
+      color: #111;
+    }
+
+    h3 {
+      font-weight: 400;
+      color: #555;
+      margin-top: 5px;
+    }
+
+    nav {
+      margin-top: 15px;
+    }
+
+    nav a, .logout-btn {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #0056d6;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #003a91;
+    }
+
+    .logout-btn {
+      background: #e63946;
+      color: #fff;
+      padding: 8px 16px;
+      border-radius: 6px;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .logout-btn:hover {
+      background: #b22222;
+    }
+
+    .content {
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .content h2 {
+      color: #0056d6;
+    }
+
+    footer {
+      background: #111;
+      color: #fff;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="1.png" alt="Pingora Logo" />
+    <h1>PINGORA</h1>
+    <h3>Connect with confidence</h3>
+    <nav>
+      <a href="friend.html">Friends</a>
+      <a href="chat.html">Chats</a>
+      <a href="profile.html">Profile</a>
+      <button onclick="logout()" class="logout-btn">Logout</button>
+    </nav>
+  </header>
+
+  <div class="content">
+    <h2>🎉 Welcome back to Pingora!</h2>
+    <p>You’re now logged in. Start exploring your friends, chats, and profile.</p>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Pingora. All rights reserved.</p>
+    <section class="features">
+      <div class="feature">
+        <h2>Real-Time Messaging</h2>
+        <p>Instantly send and receive messages with lightning speed and privacy.</p>
+      </div>
+      <div class="feature">
+        <h2>Voice & Video Calls</h2>
+        <p>Crystal-clear calling features built into the Pingora platform.</p>
+      </div>
+      <div class="feature">
+        <h2>Group Chats</h2>
+        <p>Create communities, manage teams, or stay close with family and friends.</p>
+      </div>
+    </section>
+  </footer>
+
+  <script>
+    function logout() {
+      // Supprimer les données utilisateur
+      localStorage.removeItem("pingoraUser");
+
+      // Redirection vers la page login
+      window.location.href = "Welcome.html";
+    }
+  </script>
+</body>
+</html>
